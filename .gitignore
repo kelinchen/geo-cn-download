@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Auto-downloaded tools
+.tools/
+
+# Download output
+data/
+
+# Tool cache fallback (when ~/.cache is unavailable)
+.cache/
+
+# Runtime reports
+failures.json
+download_report.json
+
+# macOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
